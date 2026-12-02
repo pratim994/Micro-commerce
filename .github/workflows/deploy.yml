@@ -41,7 +41,7 @@ jobs:
           context: ./${{ matrix.service }}  # Change the context for each service
           file: ./${{ matrix.service }}/Dockerfile  # Path to the Dockerfile for each service
           push: true
-          tags: pratim999 /${{ matrix.service }}:latest  
+          tags: pratim999/${{ matrix.service }}:latest  
 
       - name: Notify Deployment Success
         run: echo "Docker image for ${{ matrix.service }} has been successfully deployed!"
